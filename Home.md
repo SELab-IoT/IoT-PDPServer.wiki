@@ -1,4 +1,4 @@
-# SELab IoT Project
+# SELab IoT Project Wiki
 
 ## 0. Meeting Minutes
 > See [Meeting Minutes](https://github.com/SELab-IoT/XACML-Server/wiki/)
