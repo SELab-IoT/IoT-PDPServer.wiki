@@ -12,8 +12,8 @@
 
 ## 4. Getting Started
 ### PDP Develop
-* [For IntelliJ](https://github.com/SELab-IoT/XACML-Server/wiki/PDPDevelopIntelliJ)
-* [For Eclipse](https://github.com/SELab-IoT/XACML-Server/wiki/PDPDevelopEclipse)
+* [For IntelliJ](https://github.com/SELab-IoT/XACML-Server/wiki/PDP-Develop#1-intellij)
+* [For Eclipse](https://github.com/SELab-IoT/XACML-Server/wiki/PDP-Develop#2-eclipse)
 
 ### PAP Develop
 > TBA
