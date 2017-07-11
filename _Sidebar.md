@@ -1,2 +1,3 @@
 # Meeting Minutes
-[Meeting Minutes](https://github.com/SELab-IoT/XACML-Server/wiki/)
+[17/06/28 - 할일목록](https://github.com/SELab-IoT/XACML-Server/blob/document/Meeting%20Minute/0628-ToDo%20List%20Up.md)
+[이전 미팅미닛](https://github.com/SELab-IoT/XACML-Server/blob/document/Meeting%20Minute/%EC%9D%B4%EC%A0%84%20%EB%AF%B8%EB%8B%9B.txt)
