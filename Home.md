@@ -1,1 +1,1 @@
-Wiki transferred to IoT-Documents repository.
+Wiki transferred to [IoT-Documents](https://github.com/SELab-IoT/IoT-Documents/wiki) repository.
